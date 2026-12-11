@@ -137,7 +137,7 @@ Discuss the results obtained in the project.
 
 If you use the Template-Project in your research, please cite it using the following BibTeX entry:
 
-```
+```bibtex
 % Tools:
 
 @misc{softwareTemplate-Project:2027,
