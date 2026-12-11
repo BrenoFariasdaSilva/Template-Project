@@ -138,12 +138,14 @@ Discuss the results obtained in the project.
 If you use the Template-Project in your research, please cite it using the following BibTeX entry:
 
 ```
-@misc{softwareTemplate-Project:2024,
+% Tools:
+
+@misc{softwareTemplate-Project:2027,
   title = {Template-Project: Project-Description},
   author = {Breno Farias da Silva},
-  year = {2024},
+  year = {2027},
   howpublished = {https://github.com/BrenoFariasdaSilva/Template-Project},
-  note = {Accessed on September 11, 2024}
+  note = {Accessed on January 1, 2027}
 }
 ```
 
