@@ -181,6 +181,12 @@ PyDriller/repositories
 **.tar.gz
 **.zip
 
+# Prompt directories:
+**/prompt/**
+**/prompts/**
+**/Prompt/**
+**/Prompts/**
+
 # Ignore any .csv or .txt file inside the URLs List Filter and Magnet Links from URL folders
 URLs\ List\ Filter/*.txt
 URLs\ List\ Filter/*.csv
